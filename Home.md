@@ -1,0 +1,9 @@
+# What is a Data Lakehouse?
+A Data Lakehouse combines the best of both data lakes and data warehouses. It provides data lakes' raw storage capabilities and data warehouses' structured querying capabilities. This hybrid model ensures flexibility in storing vast amounts of unstructured data, while also enabling SQL-based structured queries, ensuring that businesses can derive meaningful insights from their data.
+
+We will be implementing a basic lakehouse locally on your laptop with the following components:
+* Apache Spark, which can be used for ingesting streaming or batch data into our lakehouse
+* Minio to act as our data lake repository and be the S3-compatible storage layer.
+* [Apache Iceberg](https://www.dremio.com/blog/apache-iceberg-101-your-guide-to-learning-apache-iceberg-concepts-and-practices/), as our table format, allows query engines to plan smarter, faster queries on our data lakehouse data.
+* [Nessie is our data catalog](https://www.dremio.com/getting-started-with-project-nessie-apache-iceberg-and-apache-spark-using-docker/) allowing our datasets to be discoverable and accessible across our tools. Nessie also provides git-like features for data quality, experimentation and disaster recovery. (Get even more features like an intuitive UI and automated table optimization when you use [Dremio Arctic cloud managed Nessie based catalog](https://www.dremio.com/blog/managing-data-as-code-with-dremio-arctic-easily-ensure-data-quality-in-your-data-lakehouse/).)
+* [Dremio will be our query engine](https://www.youtube.com/watch?v=d5ay8dmTKUg&pp=ygUSQWxleCBNZXJjZWQgRHJlbWlv) which we can use performantly query our data but also document, organize and deliver our data to our consumers, such as data analysts doing ad-hoc analytics or building out BI dashboards.
